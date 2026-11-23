@@ -1,0 +1,4 @@
+Linux to darmowy system operacyjny o otwartym kodzie źródłowym.
+Praca w terminalu pozwala na szybką automatyzację codziennych zadań.
+Skrypty w powłoce Bash są niezwykle przydatne dla administratorów.
+To jest ostatnie zdanie w tym pliku testowym.
